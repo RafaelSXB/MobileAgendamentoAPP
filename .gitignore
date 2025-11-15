@@ -1,0 +1,34 @@
+# Arquivos gerados pelo sistema de build
+*.apk
+*.aab
+*.ap_
+*.dex
+
+# Pastas de build
+/build
+/app/build
+
+# Arquivos gerados pelo Android Studio
+.idea
+.gradle
+local.properties
+*.iml
+
+# Arquivos de log
+capture_user_feedback
+crashes_at_startup
+
+# Arquivos de keystore (chaves de assinatura)
+*.jks
+*.keystore
+
+# Arquivos do Proguard
+/app/proguard/
+
+# Dependências baixadas
+/captures/
+.externalNativeBuild
+
+# Arquivos do sistema operacional
+.DS_Store
+Thumbs.db
